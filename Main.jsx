@@ -1,6 +1,6 @@
 import React from "react"
-import IngredientsList from "./components/IngredientsList"
-import ClaudeRecipe from "./components/ClaudeRecipe"
+import IngredientsList from "./IngredientsList"
+import ClaudeRecipe from "./ClaudeRecipe"
 // We are using Mistral now since you have that token
 import { getRecipeFromMistral } from "./ai"
 
